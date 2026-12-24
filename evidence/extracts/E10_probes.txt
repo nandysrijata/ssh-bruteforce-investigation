@@ -1,0 +1,27 @@
+E10: Connections that never tried to log in
+===========================================
+
+860 connections from 167 addresses only checked whether something was listening. 22 of them sent something other than a normal SSH greeting, listed below.
+
+line  66471 | Dec 12 01:28:08 LabSZ sshd[5612]: Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 8864
+line  96918 | Dec 12 08:33:27 LabSZ sshd[25335]: Bad protocol version identification 'GET / HTTP/1.0' from 182.48.105.210 port 30762
+line 105385 | Dec 12 19:59:54 LabSZ sshd[31507]: Bad protocol version identification '' from 185.35.63.117 port 35985
+line 124205 | Dec 15 03:49:13 LabSZ sshd[11815]: Bad protocol version identification '\026\003\001\001"\001' from 123.59.60.110 port 56667
+line 124206 | Dec 15 03:49:19 LabSZ sshd[11816]: Bad protocol version identification '\377\375\001SSH-2.0-OpenSSH_6.2' from 123.59.60.110 port 34170
+line 198929 | Dec 17 09:12:54 LabSZ sshd[29921]: Bad protocol version identification 'GET /manager/html HTTP/1.1' from 183.131.83.223 port 3282
+line 210169 | Dec 17 16:06:01 LabSZ sshd[4840]: Bad protocol version identification 'GET /manager/html HTTP/1.1' from 183.131.83.223 port 59370
+line 218201 | Dec 19 05:04:45 LabSZ sshd[9593]: Bad protocol version identification '' from 185.35.63.106 port 36186
+line 222087 | Dec 19 21:45:54 LabSZ sshd[12329]: Bad protocol version identification 'GET /manager/html HTTP/1.1' from 183.131.83.229 port 4710
+line 227731 | Dec 20 11:57:47 LabSZ sshd[15517]: Bad protocol version identification 'GET / HTTP/1.1' from 121.51.32.144 port 47195
+line 231906 | Dec 21 08:39:57 LabSZ sshd[18379]: Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 58418
+line 232126 | Dec 21 08:43:19 LabSZ sshd[18519]: Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 59237
+line 238780 | Dec 22 10:48:55 LabSZ sshd[23848]: Bad protocol version identification '\026\003\001\001"\001' from 123.59.60.110 port 52764
+line 238781 | Dec 22 10:49:01 LabSZ sshd[23849]: Bad protocol version identification '\377\375\001SSH-2.0-OpenSSH_6.2' from 123.59.60.110 port 37540
+line 281136 | Dec 30 11:23:49 LabSZ sshd[27582]: Bad protocol version identification 'SSH-2.0' from 79.177.77.24 port 56716
+line 304171 | Jan  1 07:13:38 LabSZ sshd[4390]: Bad protocol version identification 'GET / HTTP/1.1' from 193.17.174.103 port 48179
+line 408932 | Jan  2 16:25:53 LabSZ sshd[8547]: Bad protocol version identification 'GET / HTTP/1.1' from 185.124.181.90 port 53489
+line 549317 | Jan  4 04:30:50 LabSZ sshd[17246]: Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 23491
+line 632834 | Jan  5 07:59:03 LabSZ sshd[16140]: Bad protocol version identification 'CONNECT xui.ptlogin2.qq.com:443 HTTP/1.1' from 113.96.223.207 port 45014
+line 642326 | Jan  5 21:30:24 LabSZ sshd[20596]: Bad protocol version identification '\026\003\001\001"\001' from 123.59.60.110 port 37667
+line 642327 | Jan  5 21:30:30 LabSZ sshd[20597]: Bad protocol version identification '\377\375\001SSH-2.0-OpenSSH_6.2' from 123.59.60.110 port 32792
+line 645159 | Jan  6 09:14:28 LabSZ sshd[22786]: Bad protocol version identification 'SSH-2.0' from 79.177.77.24 port 63599

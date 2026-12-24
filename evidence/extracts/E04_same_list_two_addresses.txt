@@ -1,0 +1,34 @@
+E04: Two addresses, 20 days apart, used the same list
+=====================================================
+
+Usernames that match, position by position: 10,852 of 10,852.
+
+183.62.140.253    10,852 attempts, 2017-12-10 10:54:29 to 2017-12-10 17:19:17
+139.219.191.138   10,852 attempts, 2017-12-30 04:23:07 to 2017-12-30 11:33:57
+
+SHA-256 of each full username list, in order:
+  183.62.140.253    d5a18be2ceab6b62ff1955f47b887c98c00378893530936b6c47ff5098bd593d
+  139.219.191.138   d5a18be2ceab6b62ff1955f47b887c98c00378893530936b6c47ff5098bd593d
+
+First 20 attempts side by side (raw log line in brackets):
+  #   183.62.140.253               139.219.191.138
+  1   zhangyan (1024)              zhangyan (246916)
+  2   dff (1030)                   dff (246924)
+  3   root (1033)                  root (246927)
+  4   root (1036)                  root (246930)
+  5   root (1039)                  root (246933)
+  6   root (1042)                  root (246936)
+  7   root (1045)                  root (246939)
+  8   root (1048)                  root (246942)
+  9   root (1051)                  root (246945)
+  10  root (1054)                  root (246948)
+  11  root (1057)                  root (246951)
+  12  root (1060)                  root (246954)
+  13  root (1063)                  root (246957)
+  14  root (1066)                  root (246960)
+  15  root (1069)                  root (246963)
+  16  root (1072)                  root (246966)
+  17  root (1075)                  root (246969)
+  18  root (1078)                  root (246972)
+  19  root (1081)                  root (246975)
+  20  root (1084)                  root (246978)

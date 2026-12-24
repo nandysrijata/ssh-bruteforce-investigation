@@ -1,0 +1,16 @@
+E11: Periods the log does not cover
+===================================
+
+Nothing can be concluded about these periods. The first ended with a restart of the SSH service.
+
+No entries for 3 days, 0:34:51:
+  line 245373 | Dec 23 10:20:41 LabSZ sshd[28034]: PAM service(sshd) ignoring max retries; 6 > 3
+  line 245374 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0.0.0.0 port 902.
+
+No entries for 3 days, 3:52:36:
+  line 245382 | Dec 26 13:31:53 LabSZ sshd[1635]: error: Received disconnect from 10.10.5.111: 13: Authentication cancelled by user. [preauth]
+  line 245383 | Dec 29 17:24:29 LabSZ sshd[4582]: reverse mapping checking getaddrinfo for 190-179-44-124.speedy.com.ar [190.179.44.124] failed - POSSIBLE BREAK-IN ATTEMPT!
+
+Not gaps: single lines that the server wrote late. They look like jumps in time, but the log carries on around them.
+  line 421064 | Jan  1 22:38:31 LabSZ sshd[16315]: message repeated 3 times: [ Failed password for root from 218.65.30.30 port 52352 ssh2]
+  line 452398 | Jan  2 11:31:34 LabSZ sshd[3885]: Failed password for root from 182.100.67.120 port 2230 ssh2

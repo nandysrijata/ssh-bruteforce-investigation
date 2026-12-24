@@ -1,0 +1,10 @@
+Dec 20 17:24:44 LabSZ sshd[15992]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.20  user=staff-3
+Dec 20 17:24:51 LabSZ sshd[15992]: Failed password for staff-3 from 198.51.100.20 port 35777 ssh2
+Dec 20 17:25:58 LabSZ sshd[15992]: message repeated 2 times: [ Failed password for staff-3 from 198.51.100.20 port 35777 ssh2]
+Dec 20 17:25:59 LabSZ sshd[15992]: Connection closed by 198.51.100.20 [preauth]
+Dec 20 17:25:59 LabSZ sshd[15992]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.20  user=staff-3
+Dec 20 17:26:09 LabSZ sshd[15994]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.20  user=staff-3
+Dec 20 17:26:15 LabSZ sshd[15994]: Failed password for staff-3 from 198.51.100.20 port 60538 ssh2
+Dec 20 17:26:22 LabSZ sshd[15994]: Failed password for staff-3 from 198.51.100.20 port 60538 ssh2
+Dec 20 17:26:55 LabSZ sshd[15994]: Accepted password for staff-3 from 198.51.100.20 port 60538 ssh2
+Dec 20 17:26:55 LabSZ sshd[15994]: pam_unix(sshd:session): session opened for user staff-3 by (uid=0)

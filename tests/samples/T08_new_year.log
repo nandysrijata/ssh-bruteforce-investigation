@@ -1,0 +1,16 @@
+Dec 31 23:56:28 LabSZ sshd[3101]: Invalid user vyatta from 202.107.207.123
+Dec 31 23:56:28 LabSZ sshd[3101]: input_userauth_request: invalid user vyatta [preauth]
+Dec 31 23:56:28 LabSZ sshd[3101]: pam_unix(sshd:auth): check pass; user unknown
+Dec 31 23:56:28 LabSZ sshd[3101]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=202.107.207.123 
+Dec 31 23:56:30 LabSZ sshd[3101]: Failed password for invalid user vyatta from 202.107.207.123 port 52730 ssh2
+Dec 31 23:56:30 LabSZ sshd[3101]: Received disconnect from 202.107.207.123: 11: Bye Bye [preauth]
+Jan  1 00:12:28 LabSZ sshd[3117]: reverse mapping checking getaddrinfo for 74.82.254.191.ifibertv.com [74.82.254.191] failed - POSSIBLE BREAK-IN ATTEMPT!
+Jan  1 00:12:28 LabSZ sshd[3117]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=74.82.254.191  user=root
+Jan  1 00:12:30 LabSZ sshd[3117]: Failed password for root from 74.82.254.191 port 44521 ssh2
+Jan  1 00:12:43 LabSZ sshd[3117]: message repeated 5 times: [ Failed password for root from 74.82.254.191 port 44521 ssh2]
+Jan  1 00:12:43 LabSZ sshd[3117]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  1 00:12:43 LabSZ sshd[3117]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=74.82.254.191  user=root
+Jan  2 22:41:30 LabSZ sshd[16313]: Connection closed by 183.63.110.206 [preauth]
+Jan  1 22:38:31 LabSZ sshd[16315]: message repeated 3 times: [ Failed password for root from 218.65.30.30 port 52352 ssh2]
+Jan  2 22:41:31 LabSZ sshd[16315]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=183.63.110.206  user=root
+Jan  2 22:41:34 LabSZ sshd[16315]: Failed password for root from 183.63.110.206 port 39785 ssh2

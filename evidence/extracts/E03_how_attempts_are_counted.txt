@@ -1,0 +1,10 @@
+E03: One connection, six attempts, two failed-password lines
+============================================================
+
+The server wrote the first failure, then summarised the other five in one line. PAM, which keeps its own record, also says 1 + 5 = 6.
+
+line 491468 | Jan  3 10:07:04 LabSZ sshd[27130]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+line 491470 | Jan  3 10:07:06 LabSZ sshd[27130]: Failed password for root from 59.63.188.30 port 11972 ssh2
+line 491491 | Jan  3 10:07:20 LabSZ sshd[27130]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 11972 ssh2]
+line 491492 | Jan  3 10:07:20 LabSZ sshd[27130]: Disconnecting: Too many authentication failures for root [preauth]
+line 491493 | Jan  3 10:07:20 LabSZ sshd[27130]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root

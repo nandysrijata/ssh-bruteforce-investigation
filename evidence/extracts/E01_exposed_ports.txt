@@ -1,0 +1,11 @@
+E01: The server accepted SSH on three ports
+===========================================
+
+The SSH service restarted once. Its start-up lines list every port it listens on: 22, 447 and 902, on all network interfaces.
+
+line 245374 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0.0.0.0 port 902.
+line 245375 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 902.
+line 245376 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0.0.0.0 port 447.
+line 245377 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 447.
+line 245378 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on 0.0.0.0 port 22.
+line 245379 | Dec 26 10:55:32 LabSZ sshd[1155]: Server listening on :: port 22.

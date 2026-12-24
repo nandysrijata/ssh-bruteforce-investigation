@@ -1,0 +1,18 @@
+E09: The server is used to reach internal machines
+==================================================
+
+People who were logged in tried to connect onwards to the SSH port of machines at 10.10.34.x, a private network. These six attempts failed,
+which is why they were logged. Successful ones leave no trace here.
+
+line 149346 | Dec 16 17:02:11 LabSZ sshd[29026]: error: connect_to 10.10.34.41 port 22: failed.
+              accounts logged in at that moment: staff-1, staff-3
+line 221428 | Dec 19 18:48:38 LabSZ sshd[11821]: error: connect_to 10.10.34.41 port 22: failed.
+              accounts logged in at that moment: staff-6
+line 485201 | Jan  3 09:03:08 LabSZ sshd[23234]: error: connect_to 10.10.34.34 port 22: failed.
+              accounts logged in at that moment: staff-3
+line 486829 | Jan  3 09:20:43 LabSZ sshd[24377]: error: connect_to 10.10.34.43 port 22: failed.
+              accounts logged in at that moment: staff-3
+line 508202 | Jan  3 14:23:07 LabSZ sshd[2431]: error: connect_to 10.10.34.34 port 22: failed.
+              accounts logged in at that moment: staff-3
+line 595852 | Jan  4 15:18:27 LabSZ sshd[1495]: error: connect_to 10.10.34.43 port 22: failed.
+              accounts logged in at that moment: staff-3

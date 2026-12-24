@@ -1,0 +1,13 @@
+E06: 193.201.224.232 came back 8 times
+======================================
+
+Each visit made the same number of attempts, always for the username admin.
+
+visit 1  2017-12-12 01:18:32 to 01:35:08  374 attempts
+visit 2  2017-12-14 08:03:02 to 08:20:05  374 attempts
+visit 3  2017-12-16 14:57:03 to 15:14:18  374 attempts
+visit 4  2017-12-18 01:37:48 to 01:55:05  374 attempts
+visit 5  2017-12-21 08:28:47 to 08:45:57  374 attempts
+visit 6  2017-12-30 12:08:44 to 12:25:59  374 attempts
+visit 7  2018-01-04 04:30:54 to 04:47:16  374 attempts
+visit 8  2018-01-07 05:40:44 to 05:56:52  374 attempts

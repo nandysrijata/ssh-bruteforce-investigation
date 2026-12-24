@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  This page displays text typed by attackers, such as usernames. Two safeguards:
+  1. The policy below blocks every network request.
+  2. The script only inserts plain text (textContent), never HTML.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>SSH attack dashboard</title>
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,.10); --wash: #f1f1f1;
+    --group: #257de0; --other: #8a8a8a; --staff: #00b894; --good: #0aac23; --critical: #dc3c3d;
+    --g1: #84b9f3; --g2: #519ced; --g3: #257de0; --g4: #1b64be; --g5: #0e3d7e;
+    --o1: #adadad; --o2: #8f8f8f; --o3: #717171; --o4: #525252; --o5: #2e2e2e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,.10); --wash: #232323;
+      --group: #338ced; --other: #7d7d7d; --staff: #00a888;
+      --g1: #1757ac; --g2: #2370cd; --g3: #338ced; --g4: #6aabf1; --g5: #b6d5f8;
+      --o1: #565656; --o2: #717171; --o3: #8f8f8f; --o4: #b4b4b4; --o5: #dedede;
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 32px 24px 56px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 16px; line-height: 1.35; margin: 0; }
+  p { margin: 0; }
+  .quiet { color: var(--ink-2); }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin: 24px 0 16px; }
+  .filters fieldset { border: 0; margin: 0; padding: 0; }
+  .filters legend, .filters label.name { display: block; font-size: 13px; color: var(--ink-2); padding: 0; margin-bottom: 5px; }
+  .choices { display: flex; flex-wrap: wrap; gap: 6px; }
+  .choices label { position: relative; }
+  .choices input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+  .choices span, select, button { display: inline-block; font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 7px; padding: 6px 12px; }
+  .choices input:checked + span { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .choices input:hover:not(:checked) + span, button:hover { background: var(--wash); }
+  button { cursor: pointer; padding: 4px 10px; font-size: 13px; }
+  :focus-visible, .choices input:focus-visible + span { outline: 2px solid var(--group); outline-offset: 2px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 18px 20px; margin: 0; min-width: 0; }
+  .wide { grid-column: 1 / -1; }
+  .card > .quiet { font-size: 13.5px; margin: 3px 0 14px; }
+  .figures { display: flex; flex-wrap: wrap; gap: 20px 44px; align-items: end; }
+  .figures strong { display: block; font-size: 26px; line-height: 1.2; font-weight: 600; }
+  .figures .hero strong { font-size: 52px; line-height: 1.05; }
+  .figures .label { font-size: 13.5px; color: var(--ink-2); }
+  .figures .status { display: flex; align-items: center; gap: 7px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; margin-bottom: 10px; align-items: center; }
+  .key { display: inline-flex; align-items: center; gap: 6px; }
+  .swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+  .steps { display: inline-flex; gap: 2px; }
+  svg { display: block; width: 100%; overflow: visible; }
+  svg text { font-size: 12px; fill: var(--ink-2); }
+  svg text.strong { fill: var(--ink); font-weight: 600; }
+  svg text.name { fill: var(--ink); font-size: 13px; }
+  .mark { cursor: default; outline: none; }
+  .mark:hover .ink, .mark:focus .ink { filter: brightness(1.14); }
+  .mark:focus-visible .hit { stroke: var(--ink); stroke-width: 1.5; }
+  .meter { height: 14px; display: flex; gap: 2px; background: var(--wash); border-radius: 7px; overflow: hidden; margin: 6px 0 16px; }
+  details { margin-top: 12px; font-size: 13.5px; }
+  summary { cursor: pointer; color: var(--ink-2); width: fit-content; }
+  .scroll { overflow-x: auto; max-height: 320px; overflow-y: auto; margin-top: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  th, td { text-align: left; padding: 6px 14px 6px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  th { color: var(--ink-2); font-weight: 500; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tip { position: fixed; z-index: 5; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--axis); border-radius: 8px; padding: 8px 11px; font-size: 13px; line-height: 1.45; box-shadow: 0 6px 20px rgba(0,0,0,.16); max-width: 290px; }
+  #tip b { font-weight: 600; }
+  #tip i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; margin-right: 7px; vertical-align: middle; }
+  .empty { padding: 26px 0; color: var(--ink-2); }
+  footer { margin-top: 22px; font-size: 13px; color: var(--ink-2); }
+  @media (max-width: 800px) { .grid { grid-template-columns: minmax(0, 1fr); } main { padding: 22px 14px 40px; } .figures .hero strong { font-size: 44px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Password guessing attack on an SSH server</h1>
+  <p class="quiet">Server LabSZ, 10 December 2017 to 7 January 2018. Every number comes from the server's own log.</p>
+
+  <form class="filters" id="filters">
+    <fieldset>
+      <legend>Period</legend>
+      <div class="choices">
+        <label><input type="radio" name="period" value="all" checked><span>Whole log</span></label>
+        <label><input type="radio" name="period" value="first"><span>10 to 23 Dec</span></label>
+        <label><input type="radio" name="period" value="second"><span>29 Dec to 7 Jan</span></label>
+        <label><input type="radio" name="period" value="peak"><span>Busiest day, 4 Jan</span></label>
+      </div>
+    </fieldset>
+    <div>
+      <label class="name" for="source">Attack source</label>
+      <select id="source"></select>
+    </div>
+  </form>
+
+  <div class="grid">
+    <section class="card wide figures" aria-live="polite">
+      <div class="hero"><span class="label">Password guesses</span><strong id="k-attempts"></strong></div>
+      <div><span class="label">Share of the whole attack</span><strong id="k-share"></strong></div>
+      <div><span class="label">Addresses</span><strong id="k-sources"></strong></div>
+      <div><span class="label">Usernames tried</span><strong id="k-users"></strong></div>
+      <div><span class="label" id="k-logins-label"></span><strong class="status" id="k-breakins"></strong></div>
+    </section>
+
+    <figure class="card wide">
+      <h2 id="t-time"></h2>
+      <p class="quiet">The main group is 16 addresses that behaved in the same way.</p>
+      <div class="legend"><span class="key"><span class="swatch" style="background:var(--group)"></span>Main group</span><span class="key"><span class="swatch" style="background:var(--other)"></span>All other addresses</span></div>
+      <div id="c-time"></div>
+      <details><summary>View as table</summary><div class="scroll" id="d-time"></div></details>
+    </figure>
+
+    <figure class="card">
+      <h2>Busiest addresses</h2>
+      <p class="quiet">Blue bars belong to the main group.</p>
+      <div id="c-sources"></div>
+      <details><summary>View as table</summary><div class="scroll" id="d-sources"></div></details>
+    </figure>
+
+    <figure class="card">
+      <h2>Usernames tried</h2>
+      <p class="quiet" id="t-users"></p>
+      <div class="meter" id="c-root" role="img"></div>
+      <div id="c-users"></div>
+      <details><summary>View as table</summary><div class="scroll" id="d-users"></div></details>
+    </figure>
+
+    <figure class="card wide">
+      <h2 id="t-heat"></h2>
+      <p class="quiet">Stronger colour means more guesses. Look for sources that stop and come back.</p>
+      <div class="legend" id="l-heat"></div>
+      <div id="c-heat"></div>
+      <details><summary>View as table</summary><div class="scroll" id="d-heat"></div></details>
+    </figure>
+
+    <figure class="card wide">
+      <h2>Did anyone get in? Wrong passwords before each successful login</h2>
+      <p class="quiet" id="t-logins"></p>
+      <div id="c-logins"></div>
+      <details><summary>View as table</summary><div class="scroll" id="d-logins"></div></details>
+    </figure>
+
+    <section class="card wide">
+      <h2>Addresses that belong together, in the whole log</h2>
+      <p class="quiet">A strong link means the same usernames in the same order. Select a group to see it in the charts.</p>
+      <div class="scroll" style="max-height:none" id="d-groups"></div>
+    </section>
+  </div>
+
+  <footer>Data: OpenSSH log from Loghub (Zhu and others, 2023), CC BY 4.0. Times are server time. Staff mistakes are not counted as attack. Network owners were looked up in December 2026.</footer>
+</main>
+<div id="tip" hidden></div>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const DAY0 = Date.parse(D.start + "T00:00:00Z");
+const MAIN = new Set(D.main);
+const PERIODS = { all: [0, 29], first: [0, 14], second: [19, 29], peak: [25, 26] };
+const LEVELS = [[1, "1 to 9"], [10, "10 to 99"], [100, "100 to 999"], [1000, "1,000 to 9,999"], [10000, "10,000 or more"]];
+const state = { period: "all", source: "all" };
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString("en-US");
+const dayName = (d, long) => new Date(DAY0 + d * 864e5).toLocaleDateString("en-GB", { day: "numeric", month: long ? "long" : "short", timeZone: "UTC" });
+const hourName = h => String(h % 24).padStart(2, "0") + ":00";
+const showName = u => u === "" ? "(empty)" : u !== u.trim() ? "\u201c" + u + "\u201d" : u;
+const total = D.rows.reduce((sum, value, i) => i % 4 === 3 ? sum + value : sum, 0);
+
+/* Small helpers. Text always goes through textContent, so it cannot become code. */
+function make(tag, attrs, text) {
+  const node = document.createElement(tag);
+  for (const key in attrs || {}) node.setAttribute(key, attrs[key]);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function draw(parent, tag, attrs, text) {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const key in attrs || {}) node.setAttribute(key, attrs[key]);
+  if (text !== undefined) node.textContent = text;
+  parent.appendChild(node);
+  return node;
+}
+function canvas(id, height, label) {
+  const box = $(id);
+  box.replaceChildren();
+  const width = Math.max(280, box.clientWidth);
+  const svg = draw(box, "svg", { viewBox: `0 0 ${width} ${height}`, height, role: "group", "aria-label": label });
+  return { svg, width };
+}
+function nothing(id) { $(id).replaceChildren(make("p", { class: "empty" }, "No attempts in this selection.")); }
+function table(id, heads, rows) {
+  const t = make("table"), head = t.appendChild(make("thead")).appendChild(make("tr")), body = t.appendChild(make("tbody"));
+  heads.forEach(([name, numeric]) => head.appendChild(make("th", numeric ? { class: "n", scope: "col" } : { scope: "col" }, name)));
+  rows.forEach(row => {
+    const tr = body.appendChild(make("tr"));
+    row.forEach((cell, i) => { const td = tr.appendChild(make("td", heads[i][1] ? { class: "n" } : {})); cell instanceof Node ? td.appendChild(cell) : td.textContent = cell; });
+  });
+  $(id).replaceChildren(t);
+}
+/* A bar or column: square at the baseline, rounded at the data end. */
+function shape(x, y, w, h, end) {
+  const r = Math.min(4, w / 2, h / 2);
+  if (end === "top") return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
+  if (end === "right") { const q = Math.min(4, h / 2, w); return `M${x},${y}H${x + w - q}Q${x + w},${y} ${x + w},${y + q}V${y + h - q}Q${x + w},${y + h} ${x + w - q},${y + h}H${x}Z`; }
+  return `M${x},${y}H${x + w}V${y + h}H${x}Z`;
+}
+function ticks(max, count) {
+  const raw = max / count, power = 10 ** Math.floor(Math.log10(raw || 1));
+  const step = Math.max(1, [1, 2, 5, 10].map(m => m * power).find(s => s >= raw));
+  const out = []; for (let v = 0; v < max + step; v += step) { out.push(v); if (v >= max) break; }
+  return out;
+}
+const short = (v, max) => v && max >= 10000 ? (v / 1000) + "K" : fmt(v);
+
+/* Tooltip for pointer and keyboard. Arrow keys move between marks. */
+const tip = $("tip");
+function place(x, y) {
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - w - 8)) + "px";
+  tip.style.top = (y + 16 + h > innerHeight ? y - h - 12 : y + 16) + "px";
+}
+function tooltip(mark, title, lines) {
+  const fill = () => {
+    tip.replaceChildren(make("div", { style: "color:var(--ink-2)" }, title));
+    lines.forEach(([value, label, color]) => {
+      const row = tip.appendChild(make("div"));
+      if (color) row.appendChild(make("i", { style: "background:" + color }));
+      row.appendChild(make("b", {}, value)); row.append(" " + label);
+    });
+    tip.hidden = false;
+  };
+  mark.setAttribute("aria-label", title + ": " + lines.map(l => l[0] + " " + l[1]).join(", "));
+  mark.setAttribute("role", "img");
+  mark.addEventListener("pointermove", e => { fill(); place(e.clientX, e.clientY); });
+  mark.addEventListener("pointerleave", () => { tip.hidden = true; });
+  mark.addEventListener("focus", () => { fill(); const b = mark.getBoundingClientRect(); place(b.left + b.width / 2, b.top); });
+  mark.addEventListener("blur", () => { tip.hidden = true; });
+}
+function arrows(grid) {
+  grid.forEach((row, r) => row.forEach((mark, c) => {
+    mark.setAttribute("tabindex", r === 0 && c === 0 ? 0 : -1);
+    mark.addEventListener("keydown", e => {
+      const move = { ArrowRight: [0, 1], ArrowLeft: [0, -1], ArrowDown: [1, 0], ArrowUp: [-1, 0] }[e.key];
+      if (e.key === "Escape") tip.hidden = true;
+      if (!move) return;
+      e.preventDefault();
+      const next = (grid[r + move[0]] || [])[c + move[1]] || (grid.length === 1 ? row[c + move[0]] : row.length === 1 ? (grid[r + move[1]] || [])[0] : null);
+      if (next) { mark.setAttribute("tabindex", -1); next.setAttribute("tabindex", 0); next.focus(); }
+    });
+  }));
+}
+
+function select() {
+  const [from, to] = PERIODS[state.period], hourly = to - from === 1;
+  const [kind, key] = state.source.split(":");
+  const allowed = kind === "group" ? new Set(D.groups[+key].members) : kind === "ip" ? new Set([+key]) : null;
+  const count = hourly ? 24 : to - from;
+  const out = { from, to, hourly, count, attempts: 0, group: 0, bySource: new Map(), byUser: new Map(), slots: Array.from({ length: count }, () => [0, 0]), cells: new Map(), rootGroup: 0, rootOther: 0 };
+  for (let i = 0; i < D.rows.length; i += 4) {
+    const hour = D.rows[i], source = D.rows[i + 1], user = D.rows[i + 2], n = D.rows[i + 3];
+    if (hour < from * 24 || hour >= to * 24 || (allowed && !allowed.has(source))) continue;
+    const slot = hourly ? hour - from * 24 : Math.floor(hour / 24) - from, inGroup = MAIN.has(source);
+    out.attempts += n;
+    out.slots[slot][inGroup ? 0 : 1] += n;
+    out.bySource.set(source, (out.bySource.get(source) || 0) + n);
+    out.byUser.set(user, (out.byUser.get(user) || 0) + n);
+    if (!out.cells.has(source)) out.cells.set(source, new Array(count).fill(0));
+    out.cells.get(source)[slot] += n;
+    if (D.users[user] === "root") inGroup ? out.rootGroup += n : out.rootOther += n;
+  }
+  out.logins = D.logins.filter(([hour]) => hour >= from * 24 && hour < to * 24);
+  out.slotName = (i, long) => hourly ? hourName(i) : dayName(from + i, long);
+  return out;
+}
+
+function drawFigures(s) {
+  $("k-attempts").textContent = fmt(s.attempts);
+  $("k-share").textContent = (100 * s.attempts / total).toFixed(s.attempts === total ? 0 : 1) + "%";
+  $("k-sources").textContent = fmt(s.bySource.size);
+  $("k-users").textContent = fmt(s.byUser.size);
+  const bad = s.logins.filter(l => l[1] >= D.limit).length;
+  const open = s.logins.filter(l => l[2]).length;
+  $("k-logins-label").textContent = `Break-in alarms (${fmt(s.logins.length)} logins${open ? `, ${open} to confirm` : ""})`;
+  const box = $("k-breakins");
+  box.replaceChildren();
+  const icon = draw(box, "svg", { viewBox: "0 0 20 20", width: 20, height: 20, "aria-hidden": "true", style: "width:20px;height:20px" });
+  draw(icon, "circle", { cx: 10, cy: 10, r: 9, fill: bad ? "var(--critical)" : "var(--good)" });
+  draw(icon, "path", { d: bad ? "M10 5v6M10 14v.5" : "M5.8 10.4l2.8 2.8 5.6-6", stroke: "#fff", "stroke-width": 2, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" });
+  box.append(bad ? String(bad) : "None");
+}
+
+function drawTime(s) {
+  $("t-time").textContent = s.hourly ? "Guesses per hour on " + dayName(s.from, true) : "Guesses per day";
+  table("d-time", [[s.hourly ? "Hour" : "Day"], ["Main group", 1], ["All other addresses", 1], ["Total", 1]], s.slots.map((v, i) => [s.slotName(i, true), fmt(v[0]), fmt(v[1]), fmt(v[0] + v[1])]));
+  if (!s.attempts) return nothing("c-time");
+  const height = 270, top = 22, base = height - 26, left = 44, { svg, width } = canvas("c-time", height, "Guesses over time");
+  const max = Math.max(...s.slots.map(v => v[0] + v[1])), marks = ticks(max, 4), ceiling = marks[marks.length - 1];
+  const slot = (width - left) / s.count, y = v => base - v / ceiling * (base - top);
+  if (!s.hourly) {
+    const bands = D.gaps.map(g => g.map(h => Math.max(s.from, Math.min(s.to, h / 24)) - s.from)).filter(g => g[1] - g[0] > 0.5);
+    bands.forEach(g => draw(svg, "rect", { x: left + g[0] * slot, y: top, width: (g[1] - g[0]) * slot, height: base - top, fill: "var(--wash)" }));
+    if (bands.length > 1) draw(svg, "text", { x: left + (bands[0][0] + bands[bands.length - 1][1]) / 2 * slot, y: top + 18, "text-anchor": "middle" }, "No log data");
+  }
+  marks.forEach(v => {
+    if (v) draw(svg, "line", { x1: left, x2: width, y1: y(v), y2: y(v), stroke: "var(--grid)" });
+    draw(svg, "text", { x: left - 8, y: y(v) + 4, "text-anchor": "end" }, short(v, ceiling));
+  });
+  const bar = Math.min(24, slot * 0.7), every = Math.ceil(56 / slot), peak = s.slots.findIndex(v => v[0] + v[1] === max), all = [];
+  s.slots.forEach(([group, other], i) => {
+    const x = left + i * slot + (slot - bar) / 2, sum = group + other;
+    if (i % every === 0) draw(svg, "text", { x: x + bar / 2, y: base + 18, "text-anchor": "middle" }, s.slotName(i));
+    if (!sum) return;
+    const mark = draw(svg, "g", { class: "mark" });
+    draw(mark, "rect", { class: "hit", x: left + i * slot, y: top, width: slot, height: base - top, fill: "transparent" });
+    const h1 = base - y(group), h2 = base - y(other), gap = group && other && h2 > 3 ? 2 : 0;
+    if (group) draw(mark, "path", { class: "ink", d: shape(x, base - h1, bar, h1, other ? "" : "top"), fill: "var(--group)" });
+    if (other) draw(mark, "path", { class: "ink", d: shape(x, base - h1 - h2, bar, Math.max(h2 - gap, 0.8), "top"), fill: "var(--other)" });
+    if (i === peak) draw(svg, "text", { class: "strong", x: Math.min(x + bar / 2, width - 24), y: base - h1 - h2 - 7, "text-anchor": "middle" }, fmt(sum));
+    tooltip(mark, s.slotName(i, true), [[fmt(group), "main group", "var(--group)"], [fmt(other), "all other addresses", "var(--other)"], [fmt(sum), "in total"]]);
+    all.push(mark);
+  });
+  draw(svg, "line", { x1: left, x2: width, y1: base, y2: base, stroke: "var(--axis)" });
+  arrows([all]);
+}
+
+function bars(id, label, rows, twoLines) {
+  const line = twoLines ? 40 : 30, { svg, width } = canvas(id, rows.length * line + 4, label);
+  const left = twoLines ? Math.min(230, width * 0.46) : 96, room = width - left - 62, max = rows[0].value, all = [];
+  rows.forEach((row, i) => {
+    const y = i * line, h = twoLines ? 18 : 16, mid = y + line / 2;
+    const mark = draw(svg, "g", { class: "mark" });
+    draw(mark, "rect", { class: "hit", x: 0, y, width, height: line, fill: "transparent", rx: 4 });
+    draw(mark, "text", { class: "name", x: 0, y: twoLines && row.note ? mid - 2 : mid + 4 }, row.name);
+    if (twoLines && row.note) draw(mark, "text", { x: 0, y: mid + 13 }, row.note.length > left / 6.1 ? row.note.slice(0, Math.floor(left / 6.1) - 1) + "\u2026" : row.note);
+    const w = Math.max(2, row.value / max * room);
+    draw(mark, "path", { class: "ink", d: shape(left, mid - h / 2, w, h, "right"), fill: row.color });
+    draw(mark, "text", { class: "strong", x: left + w + 7, y: mid + 4 }, fmt(row.value));
+    tooltip(mark, row.name, row.lines);
+    all.push([mark]);
+  });
+  arrows(all);
+}
+
+function drawSources(s) {
+  const ranked = [...s.bySource].sort((a, b) => b[1] - a[1]);
+  table("d-sources", [["Address"], ["Network owner"], ["Main group"], ["Guesses", 1], ["Share of selection", 1]], ranked.slice(0, 100).map(([i, n]) => [D.sources[i][0], D.sources[i][1] || "not looked up", MAIN.has(i) ? "yes" : "", fmt(n), (100 * n / s.attempts).toFixed(1) + "%"]));
+  if (ranked.length > 100) $("d-sources").appendChild(make("p", { class: "quiet" }, `The 100 busiest of ${fmt(ranked.length)}. The full list is in results/sources.csv.`));
+  if (!ranked.length) return nothing("c-sources");
+  bars("c-sources", "Busiest addresses", ranked.slice(0, 10).map(([i, n]) => ({
+    name: D.sources[i][0], note: D.sources[i][1], value: n, color: MAIN.has(i) ? "var(--group)" : "var(--other)",
+    lines: [[fmt(n), "guesses"], [(100 * n / s.attempts).toFixed(1) + "%", "of this selection"], [D.sources[i][1] || "Owner not looked up", ""]],
+  })), true);
+}
+
+function drawUsers(s) {
+  const ranked = [...s.byUser].sort((a, b) => b[1] - a[1]), root = s.rootGroup + s.rootOther, meter = $("c-root"), share = s.attempts ? 100 * root / s.attempts : 0;
+  table("d-users", [["Username"], ["Guesses", 1], ["Share of selection", 1]], ranked.slice(0, 100).map(([i, n]) => [showName(D.users[i]), fmt(n), (100 * n / s.attempts).toFixed(2) + "%"]));
+  if (ranked.length > 100) $("d-users").appendChild(make("p", { class: "quiet" }, `The 100 most common of ${fmt(ranked.length)}. The full list is in results/usernames.csv.`));
+  $("t-users").textContent = s.attempts && !root ? "None of these guesses were for root." : s.attempts ? `root took ${share.toFixed(1)}% of these guesses (${fmt(root)}).` + (share < 100 ? " The bars show the other names." : "") : "";
+  meter.replaceChildren(); meter.hidden = !root;
+  meter.setAttribute("aria-label", `root: ${share.toFixed(1)}% of guesses`);
+  [[s.rootGroup, "var(--group)"], [s.rootOther, "var(--other)"]].forEach(([n, color]) => { if (n) meter.appendChild(make("div", { style: `width:${100 * n / s.attempts}%;background:${color}` })); });
+  if (!s.attempts) return nothing("c-users");
+  const rest = ranked.filter(([i]) => D.users[i] !== "root").slice(0, 10);
+  if (!rest.length) return $("c-users").replaceChildren(make("p", { class: "empty" }, "These addresses tried no other username."));
+  bars("c-users", "Usernames other than root", rest.map(([i, n]) => ({ name: showName(D.users[i]), value: n, color: "var(--other)", lines: [[fmt(n), "guesses"], [(100 * n / s.attempts).toFixed(2) + "%", "of this selection"]] })), false);
+}
+
+function drawHeat(s) {
+  $("t-heat").textContent = s.hourly ? "When each address was active, hour by hour" : "When each address was active, day by day";
+  const ranked = [...s.bySource].sort((a, b) => b[1] - a[1]).slice(0, 12).map(r => r[0]);
+  table("d-heat", [["Address"], ...s.slots.map((_, i) => [s.slotName(i), 1])], ranked.map(i => [D.sources[i][0], ...s.cells.get(i).map(n => n ? fmt(n) : "")]));
+  if (!ranked.length) return nothing("c-heat");
+  const { svg, width } = canvas("c-heat", ranked.length * 24 + 26, "Guesses by address and time"), left = 122, slot = (width - left) / s.count, every = Math.ceil(50 / slot), grid = [];
+  ranked.forEach((source, r) => {
+    draw(svg, "text", { class: "name", x: 0, y: r * 24 + 16 }, D.sources[source][0]);
+    const row = [];
+    s.cells.get(source).forEach((n, c) => {
+      const box = { x: left + c * slot, y: r * 24, width: Math.max(slot - 2, 1), height: 22, rx: 3 };
+      if (!n) { draw(svg, "rect", { ...box, fill: "var(--wash)" }); return; }
+      const level = LEVELS.filter(l => n >= l[0]).length, mark = draw(svg, "g", { class: "mark" });
+      draw(mark, "rect", { class: "ink hit", ...box, fill: `var(--${MAIN.has(source) ? "g" : "o"}${level})` });
+      tooltip(mark, `${D.sources[source][0]}, ${s.slotName(c, true)}`, [[fmt(n), "guesses"]]);
+      row.push(mark);
+    });
+    grid.push(row);
+  });
+  for (let c = 0; c < s.count; c += every) draw(svg, "text", { x: left + c * slot + (slot - 2) / 2, y: ranked.length * 24 + 16, "text-anchor": "middle" }, s.slotName(c));
+  arrows(grid);
+}
+
+function drawLogins(s) {
+  const counts = new Array(D.limit + 1).fill(0);
+  s.logins.forEach(l => counts[Math.min(l[1], D.limit)]++);
+  const worst = Math.max(0, ...s.logins.map(l => l[1])), open = s.logins.filter(l => l[2]).length;
+  $("t-logins").textContent = s.logins.length ? `There were ${fmt(s.logins.length)} successful logins in this period. The most wrong passwords from the same address in the 24 hours before one was ${worst}. The alarm goes off at ${D.limit}.${open ? ` Logins from an unusual country, still to be confirmed with the account owner: ${open}.` : ""}` : "Nobody logged in during this period.";
+  table("d-logins", [["Wrong passwords in the 24 hours before"], ["Successful logins", 1]], counts.map((n, i) => [i === D.limit ? `${i} or more (alarm)` : String(i), fmt(n)]));
+  if (!s.logins.length) return $("c-logins").replaceChildren(make("p", { class: "empty" }, "No logins to show."));
+  const height = 190, top = 22, base = height - 44, { svg, width } = canvas("c-logins", height, "Wrong passwords before each successful login"), slot = Math.min(84, width / (D.limit + 1.4)), max = Math.max(...counts), all = [];
+  counts.forEach((n, i) => {
+    const x = i * slot, h = n / max * (base - top), bar = Math.min(24, slot * 0.6), at = x + (slot - bar) / 2;
+    draw(svg, "text", { x: x + slot / 2, y: base + 17, "text-anchor": "middle" }, i === D.limit ? "10+" : String(i));
+    if (!n) return;
+    const mark = draw(svg, "g", { class: "mark" });
+    draw(mark, "rect", { class: "hit", x, y: top - 14, width: slot, height: base - top + 14, fill: "transparent" });
+    draw(mark, "path", { class: "ink", d: shape(at, base - Math.max(h, 2), bar, Math.max(h, 2), "top"), fill: "var(--staff)" });
+    draw(mark, "text", { class: "strong", x: x + slot / 2, y: base - Math.max(h, 2) - 6, "text-anchor": "middle" }, fmt(n));
+    tooltip(mark, i === 1 ? "1 wrong password before" : `${i} wrong passwords before`, [[fmt(n), n === 1 ? "login" : "logins"]]);
+    all.push(mark);
+  });
+  const line = D.limit * slot;
+  draw(svg, "line", { x1: line, x2: line, y1: top - 8, y2: base, stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" });
+  draw(svg, "text", { x: line - 7, y: top + 2, "text-anchor": "end" }, `Alarm limit: ${D.limit}`);
+  draw(svg, "line", { x1: 0, x2: (D.limit + 1) * slot, y1: base, y2: base, stroke: "var(--axis)" });
+  draw(svg, "text", { x: 0, y: base + 38 }, "Wrong passwords in the 24 hours before the login");
+  arrows([all]);
+}
+
+function render() {
+  tip.hidden = true;
+  const s = select();
+  [drawFigures, drawTime, drawSources, drawUsers, drawHeat, drawLogins].forEach(f => f(s));
+}
+
+/* Fill the source filter and the table of groups, then draw. */
+const picker = $("source");
+picker.appendChild(make("option", { value: "all" }, "All addresses"));
+const groups = picker.appendChild(make("optgroup", { label: "Linked groups" }));
+D.groups.forEach((g, i) => groups.appendChild(make("option", { value: "group:" + i }, g.name)));
+const single = picker.appendChild(make("optgroup", { label: "Single addresses" }));
+[...Array(10).keys()].forEach(i => single.appendChild(make("option", { value: "ip:" + i }, D.sources[i][0])));
+single.appendChild(make("option", { value: "ip:" + D.returning }, D.sources[D.returning][0] + " (came back 8 times)"));
+
+table("d-groups", [["Group"], ["What links them"], ["Link"], ["Guesses", 1], ["Addresses"], [""]], D.groups.map((g, i) => {
+  const button = make("button", { type: "button", "aria-label": "Show " + g.name + " in the charts" }, "Show");
+  button.addEventListener("click", () => { state.source = picker.value = "group:" + i; render(); scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
+  return [g.name, g.basis, g.strength, fmt(g.attempts), g.members.map(m => D.sources[m][0]).join(", "), button];
+}));
+
+const legend = $("l-heat");
+[["g", "Main group"], ["o", "Other"]].forEach(([letter, name]) => {
+  const key = legend.appendChild(make("span", { class: "key" })), steps = make("span", { class: "steps" });
+  LEVELS.forEach((level, i) => steps.appendChild(make("span", { class: "swatch", style: `background:var(--${letter}${i + 1})`, title: level[1] + " guesses" })));
+  key.append(name + " "); key.appendChild(steps);
+});
+legend.appendChild(make("span", { class: "quiet" }, "Steps: " + LEVELS.map(l => l[1]).join(", ")));
+
+$("filters").addEventListener("change", e => { e.target === picker ? state.source = picker.value : state.period = e.target.value; render(); });
+$("filters").addEventListener("submit", e => e.preventDefault());
+let waiting; addEventListener("resize", () => { clearTimeout(waiting); waiting = setTimeout(render, 120); });
+render();
+</script>
+</body>
+</html>

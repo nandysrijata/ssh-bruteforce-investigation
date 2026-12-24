@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11">
+<title>Attack attempts per day, split into the main group and all other addresses</title>
+<rect width="760" height="300" fill="#ffffff"/>
+<rect x="46" y="8" width="10" height="10" rx="2" fill="#257de0"/><text x="61" y="17" fill="#191919">Main group (16 addresses)</text>
+<rect x="218" y="8" width="10" height="10" rx="2" fill="#8a8a8a"/><text x="233" y="17" fill="#191919">All other addresses</text>
+<rect x="373.0" y="44" width="73.6" height="226" fill="#f1f1f1"/>
+<rect x="449.2" y="44" width="77.0" height="226" fill="#f1f1f1"/>
+<line x1="46" x2="752" y1="213.5" y2="213.5" stroke="#e7e7e7"/>
+<text x="39" y="217.5" text-anchor="end" fill="#666666">20K</text>
+<line x1="46" x2="752" y1="157.0" y2="157.0" stroke="#e7e7e7"/>
+<text x="39" y="161.0" text-anchor="end" fill="#666666">40K</text>
+<line x1="46" x2="752" y1="100.5" y2="100.5" stroke="#e7e7e7"/>
+<text x="39" y="104.5" text-anchor="end" fill="#666666">60K</text>
+<line x1="46" x2="752" y1="44.0" y2="44.0" stroke="#e7e7e7"/>
+<text x="39" y="48.0" text-anchor="end" fill="#666666">80K</text>
+<text x="449.6" y="60" text-anchor="middle" fill="#666666">No log data</text>
+<rect x="49.2" y="234.8" width="18.0" height="35.2" fill="#8a8a8a"/>
+<text x="58.2" y="287" text-anchor="middle" fill="#666666">10 Dec</text>
+<rect x="73.5" y="249.5" width="18.0" height="20.5" fill="#8a8a8a"/>
+<rect x="97.9" y="232.0" width="18.0" height="38.0" fill="#8a8a8a"/>
+<rect x="122.2" y="260.8" width="18.0" height="9.2" fill="#8a8a8a"/>
+<rect x="146.6" y="265.8" width="18.0" height="4.2" fill="#8a8a8a"/>
+<text x="155.6" y="287" text-anchor="middle" fill="#666666">14 Dec</text>
+<rect x="170.9" y="255.3" width="18.0" height="14.7" fill="#8a8a8a"/>
+<rect x="195.2" y="244.9" width="18.0" height="25.1" fill="#8a8a8a"/>
+<rect x="219.6" y="230.3" width="18.0" height="39.7" fill="#8a8a8a"/>
+<rect x="243.9" y="265.9" width="18.0" height="4.1" fill="#8a8a8a"/>
+<text x="252.9" y="287" text-anchor="middle" fill="#666666">18 Dec</text>
+<rect x="268.3" y="266.7" width="18.0" height="3.3" fill="#8a8a8a"/>
+<rect x="292.6" y="266.4" width="18.0" height="3.6" fill="#8a8a8a"/>
+<rect x="317.0" y="265.8" width="18.0" height="4.2" fill="#8a8a8a"/>
+<rect x="341.3" y="265.3" width="18.0" height="4.7" fill="#8a8a8a"/>
+<text x="350.3" y="287" text-anchor="middle" fill="#666666">22 Dec</text>
+<rect x="365.7" y="268.2" width="18.0" height="1.8" fill="#8a8a8a"/>
+<text x="447.7" y="287" text-anchor="middle" fill="#666666">26 Dec</text>
+<rect x="511.7" y="268.5" width="18.0" height="1.5" fill="#257de0"/>
+<rect x="511.7" y="267.6" width="18.0" height="0.9" fill="#8a8a8a"/>
+<rect x="536.1" y="266.7" width="18.0" height="3.3" fill="#257de0"/>
+<rect x="536.1" y="231.3" width="18.0" height="33.4" fill="#8a8a8a"/>
+<text x="545.1" y="287" text-anchor="middle" fill="#666666">30 Dec</text>
+<rect x="560.4" y="254.7" width="18.0" height="15.3" fill="#257de0"/>
+<rect x="560.4" y="250.1" width="18.0" height="2.6" fill="#8a8a8a"/>
+<rect x="584.8" y="165.6" width="18.0" height="104.4" fill="#257de0"/>
+<rect x="584.8" y="162.8" width="18.0" height="2.8" fill="#8a8a8a"/>
+<rect x="609.1" y="129.3" width="18.0" height="140.7" fill="#257de0"/>
+<rect x="609.1" y="104.1" width="18.0" height="23.2" fill="#8a8a8a"/>
+<rect x="633.4" y="191.7" width="18.0" height="78.3" fill="#257de0"/>
+<rect x="633.4" y="127.2" width="18.0" height="62.5" fill="#8a8a8a"/>
+<text x="642.4" y="287" text-anchor="middle" fill="#666666">3 Jan</text>
+<rect x="657.8" y="58.0" width="18.0" height="212.0" fill="#257de0"/>
+<rect x="657.8" y="51.4" width="18.0" height="4.6" fill="#8a8a8a"/>
+<text x="666.8" y="45.4" text-anchor="middle" fill="#191919" font-weight="600">77,388</text>
+<rect x="682.1" y="219.6" width="18.0" height="50.4" fill="#257de0"/>
+<rect x="682.1" y="214.2" width="18.0" height="3.4" fill="#8a8a8a"/>
+<rect x="706.5" y="265.2" width="18.0" height="4.8" fill="#257de0"/>
+<rect x="706.5" y="261.7" width="18.0" height="1.5" fill="#8a8a8a"/>
+<rect x="730.8" y="264.2" width="18.0" height="5.8" fill="#8a8a8a"/>
+<text x="739.8" y="287" text-anchor="middle" fill="#666666">7 Jan</text>
+<line x1="46" x2="752" y1="270" y2="270" stroke="#c2c2c2"/></svg>

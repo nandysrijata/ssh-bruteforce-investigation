@@ -1,0 +1,12 @@
+E08: Two logins to confirm with the account owners
+==================================================
+
+Both came from a home internet provider in the United States (Comcast). The other 180 logins came from networks in mainland China or
+Hong Kong (registry lookup, 22 December 2026). Neither address made a single wrong guess, so neither looks like the result of this
+attack. The log cannot show whether the account owner was really travelling.
+
+2017-12-14 04:40:02  staff-3 from 67.160.100.x, session ended 2017-12-14 05:41:05. Logins by this account in the whole log: 63. From this network: 1.
+2018-01-05 12:21:42  staff-9 from 73.239.249.x, session ended 2018-01-05 14:33:47. Logins by this account in the whole log: 1. From this network: 1.
+
+line 118151 | Dec 14 04:40:02 LabSZ sshd[8043]: Accepted password for staff-3 from 67.160.100.x port 50403 ssh2
+line 638942 | Jan  5 12:21:42 LabSZ sshd[18784]: Accepted password for staff-9 from 73.239.249.x port 58166 ssh2

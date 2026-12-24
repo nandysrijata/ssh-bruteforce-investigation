@@ -1,0 +1,16 @@
+E02: The busiest source, 59.63.188.30
+=====================================
+
+86,294 attempts between 2018-01-03 10:07:06 and 2018-01-05 12:22:59, all for the username root.
+Below: its first and last connections.
+
+line 491468 | Jan  3 10:07:04 LabSZ sshd[27130]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+line 491470 | Jan  3 10:07:06 LabSZ sshd[27130]: Failed password for root from 59.63.188.30 port 11972 ssh2
+line 491491 | Jan  3 10:07:20 LabSZ sshd[27130]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 11972 ssh2]
+line 491492 | Jan  3 10:07:20 LabSZ sshd[27130]: Disconnecting: Too many authentication failures for root [preauth]
+line 491493 | Jan  3 10:07:20 LabSZ sshd[27130]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+line 491494 | Jan  3 10:07:20 LabSZ sshd[27130]: PAM service(sshd) ignoring max retries; 6 > 3
+...
+line 638996 | Jan  5 12:22:57 LabSZ sshd[18880]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+line 638997 | Jan  5 12:22:59 LabSZ sshd[18880]: Failed password for root from 59.63.188.30 port 48575 ssh2
+line 638998 | Jan  5 12:22:59 LabSZ sshd[18880]: Received disconnect from 59.63.188.30: 11:  [preauth]

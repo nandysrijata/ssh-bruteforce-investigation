@@ -1,0 +1,9 @@
+group,strength,basis,attempts_each,attempts_total,usernames,addresses
+L1,Moderate,"Same behaviour: only root, six guesses per connection, no goodbye text",varies,216156,1,59.63.188.30 58.242.83.25 218.65.30.30 218.87.109.156 182.100.67.120 182.100.67.52 218.65.30.126 218.65.30.124 218.65.30.123 218.65.30.43 218.87.109.154 218.65.30.122 218.65.30.190 182.100.67.4 218.65.30.40 218.65.30.61
+L2,Moderate,Runs of exactly the same length,8670,26010,1,183.192.189.131 183.238.178.195 183.129.154.138
+L3,Strong,Same usernames in the same order,10852,21704,51,183.62.140.253 139.219.191.138
+L4,Strong,Same usernames in the same order,442,884,37,203.190.163.125 117.52.87.214
+L5,Strong,Same usernames in the same order,61,488,18,158.140.138.225 132.147.49.216 66.171.88.199 103.224.166.40 190.196.234.141 187.119.142.14 118.96.253.193 94.167.233.38
+L6,Strong,Same usernames in the same order,63,189,25,118.97.104.142 203.158.215.184 58.217.157.177
+L7,Strong,Same usernames in the same order,50,100,13,179.147.52.119 179.167.112.99
+L8,Strong,Same usernames in the same order,45,90,31,103.207.39.38 103.89.89.221

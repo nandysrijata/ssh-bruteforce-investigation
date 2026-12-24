@@ -1,0 +1,11 @@
+E12: Working out the year
+=========================
+
+The log never states a year. The archive remembers when the log file was last saved, and that matches the final entry if the server used UTC+8.
+
+Log file last saved (UTC)     2018-01-07 10:04:48
+Log file last saved (UTC+8)   2018-01-07 18:04:48
+Final entry in the log        01-07 17:22:01
+Difference                    0:42:47
+
+line 655147 | Jan  7 17:22:01 LabSZ sshd[30291]: pam_unix(sshd:session): session opened for user staff-2 by (uid=0)

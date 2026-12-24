@@ -1,0 +1,48 @@
+{
+  "log": {
+    "lines": 655147,
+    "unparsed_lines": 0,
+    "first_event": "2017-12-10 06:55:46",
+    "last_event": "2018-01-07 17:22:01",
+    "year_is_inferred": true
+  },
+  "all_failed_logins": {
+    "total": 344631,
+    "counted_separately_by_pam": 344619,
+    "log_lines_that_mention_them": 197587,
+    "staff_mistakes": 26,
+    "staff_addresses_with_mistakes": 8
+  },
+  "attack": {
+    "attempts": 344605,
+    "sources": 1000,
+    "usernames": 1743,
+    "top_source": "59.63.188.30",
+    "top_source_attempts": 86294,
+    "top_10_share_percent": 74.9,
+    "root_attempts": 323826,
+    "attempts_on_accounts_that_do_not_exist": 19852,
+    "probe_connections": 860
+  },
+  "logins": {
+    "successful": 182,
+    "accounts": 9,
+    "addresses": 42,
+    "most_failures_24h_before_a_login": 6,
+    "break_ins_suspected": 0,
+    "to_confirm_with_owner": 2
+  },
+  "alerts": {
+    "total": 561,
+    "by_rule": {
+      "R1": 283,
+      "R2": 177,
+      "R4": 101
+    },
+    "by_severity": {
+      "High": 460,
+      "Medium": 101
+    }
+  },
+  "linked_groups": 8
+}

@@ -1,0 +1,334 @@
+Dec 12 23:54:19 LabSZ sshd[31906]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:19 LabSZ sshd[31906]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:22 LabSZ sshd[31906]: Failed password for root from 158.140.138.225 port 58620 ssh2
+Dec 12 23:54:22 LabSZ sshd[31906]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:25 LabSZ sshd[31908]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:26 LabSZ sshd[31908]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:28 LabSZ sshd[31908]: Failed password for root from 158.140.138.225 port 58792 ssh2
+Dec 12 23:54:28 LabSZ sshd[31908]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:31 LabSZ sshd[31910]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:31 LabSZ sshd[31910]: Invalid user ubnt from 158.140.138.225
+Dec 12 23:54:31 LabSZ sshd[31910]: input_userauth_request: invalid user ubnt [preauth]
+Dec 12 23:54:31 LabSZ sshd[31910]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:54:31 LabSZ sshd[31910]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:54:33 LabSZ sshd[31910]: Failed password for invalid user ubnt from 158.140.138.225 port 59023 ssh2
+Dec 12 23:54:33 LabSZ sshd[31910]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:36 LabSZ sshd[31912]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:36 LabSZ sshd[31912]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:38 LabSZ sshd[31912]: Failed password for root from 158.140.138.225 port 59182 ssh2
+Dec 12 23:54:38 LabSZ sshd[31912]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:40 LabSZ sshd[31914]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:40 LabSZ sshd[31914]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:42 LabSZ sshd[31914]: Failed password for root from 158.140.138.225 port 59393 ssh2
+Dec 12 23:54:42 LabSZ sshd[31914]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:44 LabSZ sshd[31916]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:45 LabSZ sshd[31916]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:47 LabSZ sshd[31916]: Failed password for root from 158.140.138.225 port 59514 ssh2
+Dec 12 23:54:47 LabSZ sshd[31916]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:49 LabSZ sshd[31918]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:49 LabSZ sshd[31918]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:52 LabSZ sshd[31918]: Failed password for root from 158.140.138.225 port 59714 ssh2
+Dec 12 23:54:52 LabSZ sshd[31918]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:54:55 LabSZ sshd[31920]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:54:56 LabSZ sshd[31920]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:54:58 LabSZ sshd[31920]: Failed password for root from 158.140.138.225 port 59869 ssh2
+Dec 12 23:54:58 LabSZ sshd[31920]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:02 LabSZ sshd[31922]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:02 LabSZ sshd[31922]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:04 LabSZ sshd[31922]: Failed password for root from 158.140.138.225 port 60106 ssh2
+Dec 12 23:55:05 LabSZ sshd[31922]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:07 LabSZ sshd[31924]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:08 LabSZ sshd[31924]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:10 LabSZ sshd[31924]: Failed password for root from 158.140.138.225 port 60314 ssh2
+Dec 12 23:55:10 LabSZ sshd[31924]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:13 LabSZ sshd[31926]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:13 LabSZ sshd[31926]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:15 LabSZ sshd[31926]: Failed password for root from 158.140.138.225 port 60516 ssh2
+Dec 12 23:55:16 LabSZ sshd[31926]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:18 LabSZ sshd[31928]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:18 LabSZ sshd[31928]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:20 LabSZ sshd[31928]: Failed password for root from 158.140.138.225 port 60708 ssh2
+Dec 12 23:55:20 LabSZ sshd[31928]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:22 LabSZ sshd[31930]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:22 LabSZ sshd[31930]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:24 LabSZ sshd[31930]: Failed password for root from 158.140.138.225 port 60869 ssh2
+Dec 12 23:55:24 LabSZ sshd[31930]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:27 LabSZ sshd[31932]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:27 LabSZ sshd[31932]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:29 LabSZ sshd[31932]: Failed password for root from 158.140.138.225 port 32786 ssh2
+Dec 12 23:55:29 LabSZ sshd[31932]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:31 LabSZ sshd[31934]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:31 LabSZ sshd[31934]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:34 LabSZ sshd[31934]: Failed password for root from 158.140.138.225 port 32959 ssh2
+Dec 12 23:55:34 LabSZ sshd[31934]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:37 LabSZ sshd[31936]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:37 LabSZ sshd[31936]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:39 LabSZ sshd[31936]: Failed password for root from 158.140.138.225 port 33125 ssh2
+Dec 12 23:55:39 LabSZ sshd[31936]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:41 LabSZ sshd[31938]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:41 LabSZ sshd[31938]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:43 LabSZ sshd[31938]: Failed password for root from 158.140.138.225 port 33315 ssh2
+Dec 12 23:55:44 LabSZ sshd[31938]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:46 LabSZ sshd[31940]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:47 LabSZ sshd[31940]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:49 LabSZ sshd[31940]: Failed password for root from 158.140.138.225 port 33459 ssh2
+Dec 12 23:55:49 LabSZ sshd[31940]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:51 LabSZ sshd[31942]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:51 LabSZ sshd[31942]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:54 LabSZ sshd[31942]: Failed password for root from 158.140.138.225 port 33641 ssh2
+Dec 12 23:55:54 LabSZ sshd[31942]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:55:56 LabSZ sshd[31944]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:55:57 LabSZ sshd[31944]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:55:59 LabSZ sshd[31944]: Failed password for root from 158.140.138.225 port 33830 ssh2
+Dec 12 23:55:59 LabSZ sshd[31944]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:01 LabSZ sshd[31946]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:02 LabSZ sshd[31946]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:04 LabSZ sshd[31946]: Failed password for root from 158.140.138.225 port 33991 ssh2
+Dec 12 23:56:04 LabSZ sshd[31946]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:06 LabSZ sshd[31948]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:07 LabSZ sshd[31948]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:09 LabSZ sshd[31948]: Failed password for root from 158.140.138.225 port 34144 ssh2
+Dec 12 23:56:09 LabSZ sshd[31948]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:11 LabSZ sshd[31950]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:12 LabSZ sshd[31950]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:13 LabSZ sshd[31950]: Failed password for root from 158.140.138.225 port 34357 ssh2
+Dec 12 23:56:14 LabSZ sshd[31950]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:16 LabSZ sshd[31952]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:16 LabSZ sshd[31952]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:19 LabSZ sshd[31952]: Failed password for root from 158.140.138.225 port 34485 ssh2
+Dec 12 23:56:19 LabSZ sshd[31952]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:21 LabSZ sshd[31954]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:22 LabSZ sshd[31954]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:24 LabSZ sshd[31954]: Failed password for root from 158.140.138.225 port 34679 ssh2
+Dec 12 23:56:24 LabSZ sshd[31954]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:26 LabSZ sshd[31956]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:27 LabSZ sshd[31956]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:29 LabSZ sshd[31956]: Failed password for root from 158.140.138.225 port 34861 ssh2
+Dec 12 23:56:29 LabSZ sshd[31956]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:32 LabSZ sshd[31958]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:32 LabSZ sshd[31958]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:56:34 LabSZ sshd[31958]: Failed password for root from 158.140.138.225 port 35048 ssh2
+Dec 12 23:56:34 LabSZ sshd[31958]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:38 LabSZ sshd[31960]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:38 LabSZ sshd[31960]: Invalid user admin from 158.140.138.225
+Dec 12 23:56:38 LabSZ sshd[31960]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:56:38 LabSZ sshd[31960]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:56:38 LabSZ sshd[31960]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:56:40 LabSZ sshd[31960]: Failed password for invalid user admin from 158.140.138.225 port 35222 ssh2
+Dec 12 23:56:40 LabSZ sshd[31960]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:42 LabSZ sshd[31962]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:42 LabSZ sshd[31962]: Invalid user admin from 158.140.138.225
+Dec 12 23:56:42 LabSZ sshd[31962]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:56:43 LabSZ sshd[31962]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:56:43 LabSZ sshd[31962]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:56:45 LabSZ sshd[31962]: Failed password for invalid user admin from 158.140.138.225 port 35441 ssh2
+Dec 12 23:56:45 LabSZ sshd[31962]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:47 LabSZ sshd[31964]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:47 LabSZ sshd[31964]: Invalid user admin from 158.140.138.225
+Dec 12 23:56:47 LabSZ sshd[31964]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:56:47 LabSZ sshd[31964]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:56:47 LabSZ sshd[31964]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:56:49 LabSZ sshd[31964]: Failed password for invalid user admin from 158.140.138.225 port 35607 ssh2
+Dec 12 23:56:49 LabSZ sshd[31964]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:51 LabSZ sshd[31966]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:51 LabSZ sshd[31966]: Invalid user admin from 158.140.138.225
+Dec 12 23:56:51 LabSZ sshd[31966]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:56:51 LabSZ sshd[31966]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:56:51 LabSZ sshd[31966]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:56:54 LabSZ sshd[31966]: Failed password for invalid user admin from 158.140.138.225 port 35747 ssh2
+Dec 12 23:56:54 LabSZ sshd[31966]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:56:58 LabSZ sshd[31968]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:56:58 LabSZ sshd[31968]: Invalid user admin from 158.140.138.225
+Dec 12 23:56:58 LabSZ sshd[31968]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:56:58 LabSZ sshd[31968]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:56:58 LabSZ sshd[31968]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:00 LabSZ sshd[31968]: Failed password for invalid user admin from 158.140.138.225 port 35939 ssh2
+Dec 12 23:57:01 LabSZ sshd[31968]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:03 LabSZ sshd[31970]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:03 LabSZ sshd[31970]: Invalid user admin from 158.140.138.225
+Dec 12 23:57:03 LabSZ sshd[31970]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:57:03 LabSZ sshd[31970]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:03 LabSZ sshd[31970]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:06 LabSZ sshd[31970]: Failed password for invalid user admin from 158.140.138.225 port 36150 ssh2
+Dec 12 23:57:06 LabSZ sshd[31970]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:08 LabSZ sshd[31972]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:08 LabSZ sshd[31972]: Invalid user admin from 158.140.138.225
+Dec 12 23:57:08 LabSZ sshd[31972]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:57:09 LabSZ sshd[31972]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:09 LabSZ sshd[31972]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:11 LabSZ sshd[31972]: Failed password for invalid user admin from 158.140.138.225 port 36322 ssh2
+Dec 12 23:57:11 LabSZ sshd[31972]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:13 LabSZ sshd[31974]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:13 LabSZ sshd[31974]: Invalid user admin from 158.140.138.225
+Dec 12 23:57:13 LabSZ sshd[31974]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:57:14 LabSZ sshd[31974]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:14 LabSZ sshd[31974]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:16 LabSZ sshd[31974]: Failed password for invalid user admin from 158.140.138.225 port 36521 ssh2
+Dec 12 23:57:16 LabSZ sshd[31974]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:18 LabSZ sshd[31976]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:18 LabSZ sshd[31976]: Invalid user admin from 158.140.138.225
+Dec 12 23:57:18 LabSZ sshd[31976]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:57:18 LabSZ sshd[31976]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:18 LabSZ sshd[31976]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:20 LabSZ sshd[31976]: Failed password for invalid user admin from 158.140.138.225 port 36688 ssh2
+Dec 12 23:57:21 LabSZ sshd[31976]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:23 LabSZ sshd[31978]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:23 LabSZ sshd[31978]: Invalid user admin from 158.140.138.225
+Dec 12 23:57:23 LabSZ sshd[31978]: input_userauth_request: invalid user admin [preauth]
+Dec 12 23:57:23 LabSZ sshd[31978]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:23 LabSZ sshd[31978]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:24 LabSZ sshd[31978]: Failed password for invalid user admin from 158.140.138.225 port 36854 ssh2
+Dec 12 23:57:24 LabSZ sshd[31978]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:26 LabSZ sshd[31980]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:26 LabSZ sshd[31980]: Invalid user user from 158.140.138.225
+Dec 12 23:57:26 LabSZ sshd[31980]: input_userauth_request: invalid user user [preauth]
+Dec 12 23:57:27 LabSZ sshd[31980]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:27 LabSZ sshd[31980]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:29 LabSZ sshd[31980]: Failed password for invalid user user from 158.140.138.225 port 36972 ssh2
+Dec 12 23:57:30 LabSZ sshd[31980]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:32 LabSZ sshd[31982]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:32 LabSZ sshd[31982]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:57:35 LabSZ sshd[31982]: Failed password for root from 158.140.138.225 port 37161 ssh2
+Dec 12 23:57:35 LabSZ sshd[31982]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:37 LabSZ sshd[31984]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:37 LabSZ sshd[31984]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:57:39 LabSZ sshd[31984]: Failed password for root from 158.140.138.225 port 37333 ssh2
+Dec 12 23:57:40 LabSZ sshd[31984]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:42 LabSZ sshd[31986]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:42 LabSZ sshd[31986]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:57:44 LabSZ sshd[31986]: Failed password for root from 158.140.138.225 port 37511 ssh2
+Dec 12 23:57:44 LabSZ sshd[31986]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:46 LabSZ sshd[31988]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:46 LabSZ sshd[31988]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:57:48 LabSZ sshd[31988]: Failed password for root from 158.140.138.225 port 37654 ssh2
+Dec 12 23:57:49 LabSZ sshd[31988]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:51 LabSZ sshd[31990]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:51 LabSZ sshd[31990]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225  user=root
+Dec 12 23:57:53 LabSZ sshd[31990]: Failed password for root from 158.140.138.225 port 37824 ssh2
+Dec 12 23:57:54 LabSZ sshd[31990]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:57:56 LabSZ sshd[31992]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:57:56 LabSZ sshd[31992]: Invalid user pi from 158.140.138.225
+Dec 12 23:57:56 LabSZ sshd[31992]: input_userauth_request: invalid user pi [preauth]
+Dec 12 23:57:56 LabSZ sshd[31992]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:57:56 LabSZ sshd[31992]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:57:57 LabSZ sshd[31992]: Failed password for invalid user pi from 158.140.138.225 port 38011 ssh2
+Dec 12 23:57:58 LabSZ sshd[31992]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:00 LabSZ sshd[31994]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:00 LabSZ sshd[31994]: Invalid user pi from 158.140.138.225
+Dec 12 23:58:00 LabSZ sshd[31994]: input_userauth_request: invalid user pi [preauth]
+Dec 12 23:58:01 LabSZ sshd[31994]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:01 LabSZ sshd[31994]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:03 LabSZ sshd[31994]: Failed password for invalid user pi from 158.140.138.225 port 38163 ssh2
+Dec 12 23:58:03 LabSZ sshd[31994]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:05 LabSZ sshd[31996]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:05 LabSZ sshd[31996]: Invalid user xbmc from 158.140.138.225
+Dec 12 23:58:05 LabSZ sshd[31996]: input_userauth_request: invalid user xbmc [preauth]
+Dec 12 23:58:05 LabSZ sshd[31996]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:05 LabSZ sshd[31996]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:07 LabSZ sshd[31996]: Failed password for invalid user xbmc from 158.140.138.225 port 38338 ssh2
+Dec 12 23:58:07 LabSZ sshd[31996]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:10 LabSZ sshd[31998]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:10 LabSZ sshd[31998]: Invalid user volumio from 158.140.138.225
+Dec 12 23:58:10 LabSZ sshd[31998]: input_userauth_request: invalid user volumio [preauth]
+Dec 12 23:58:10 LabSZ sshd[31998]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:10 LabSZ sshd[31998]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:12 LabSZ sshd[31998]: Failed password for invalid user volumio from 158.140.138.225 port 38487 ssh2
+Dec 12 23:58:12 LabSZ sshd[31998]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:15 LabSZ sshd[32000]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:15 LabSZ sshd[32000]: Invalid user oracle from 158.140.138.225
+Dec 12 23:58:15 LabSZ sshd[32000]: input_userauth_request: invalid user oracle [preauth]
+Dec 12 23:58:15 LabSZ sshd[32000]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:15 LabSZ sshd[32000]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:17 LabSZ sshd[32000]: Failed password for invalid user oracle from 158.140.138.225 port 38681 ssh2
+Dec 12 23:58:17 LabSZ sshd[32000]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:19 LabSZ sshd[32002]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:19 LabSZ sshd[32002]: Invalid user nagios from 158.140.138.225
+Dec 12 23:58:19 LabSZ sshd[32002]: input_userauth_request: invalid user nagios [preauth]
+Dec 12 23:58:20 LabSZ sshd[32002]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:20 LabSZ sshd[32002]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:21 LabSZ sshd[32002]: Failed password for invalid user nagios from 158.140.138.225 port 38839 ssh2
+Dec 12 23:58:22 LabSZ sshd[32002]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:24 LabSZ sshd[32004]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:24 LabSZ sshd[32004]: Invalid user vagrant from 158.140.138.225
+Dec 12 23:58:24 LabSZ sshd[32004]: input_userauth_request: invalid user vagrant [preauth]
+Dec 12 23:58:24 LabSZ sshd[32004]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:24 LabSZ sshd[32004]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:26 LabSZ sshd[32004]: Failed password for invalid user vagrant from 158.140.138.225 port 38993 ssh2
+Dec 12 23:58:26 LabSZ sshd[32004]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:28 LabSZ sshd[32006]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:28 LabSZ sshd[32006]: Invalid user support from 158.140.138.225
+Dec 12 23:58:28 LabSZ sshd[32006]: input_userauth_request: invalid user support [preauth]
+Dec 12 23:58:29 LabSZ sshd[32006]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:29 LabSZ sshd[32006]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:30 LabSZ sshd[32006]: Failed password for invalid user support from 158.140.138.225 port 39122 ssh2
+Dec 12 23:58:30 LabSZ sshd[32006]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:32 LabSZ sshd[32009]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:32 LabSZ sshd[32009]: Invalid user debian from 158.140.138.225
+Dec 12 23:58:32 LabSZ sshd[32009]: input_userauth_request: invalid user debian [preauth]
+Dec 12 23:58:33 LabSZ sshd[32009]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:33 LabSZ sshd[32009]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:35 LabSZ sshd[32009]: Failed password for invalid user debian from 158.140.138.225 port 39297 ssh2
+Dec 12 23:58:35 LabSZ sshd[32009]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:37 LabSZ sshd[32011]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:37 LabSZ sshd[32011]: Invalid user ubuntu from 158.140.138.225
+Dec 12 23:58:37 LabSZ sshd[32011]: input_userauth_request: invalid user ubuntu [preauth]
+Dec 12 23:58:38 LabSZ sshd[32011]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:38 LabSZ sshd[32011]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:40 LabSZ sshd[32011]: Failed password for invalid user ubuntu from 158.140.138.225 port 39450 ssh2
+Dec 12 23:58:40 LabSZ sshd[32011]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:42 LabSZ sshd[32013]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:42 LabSZ sshd[32013]: Invalid user debian from 158.140.138.225
+Dec 12 23:58:42 LabSZ sshd[32013]: input_userauth_request: invalid user debian [preauth]
+Dec 12 23:58:43 LabSZ sshd[32013]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:43 LabSZ sshd[32013]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:44 LabSZ sshd[32013]: Failed password for invalid user debian from 158.140.138.225 port 39640 ssh2
+Dec 12 23:58:44 LabSZ sshd[32013]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:46 LabSZ sshd[32015]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:46 LabSZ sshd[32015]: Invalid user ubuntu from 158.140.138.225
+Dec 12 23:58:46 LabSZ sshd[32015]: input_userauth_request: invalid user ubuntu [preauth]
+Dec 12 23:58:47 LabSZ sshd[32015]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:47 LabSZ sshd[32015]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:49 LabSZ sshd[32015]: Failed password for invalid user ubuntu from 158.140.138.225 port 39786 ssh2
+Dec 12 23:58:49 LabSZ sshd[32015]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:51 LabSZ sshd[32017]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:51 LabSZ sshd[32017]: Invalid user alarm from 158.140.138.225
+Dec 12 23:58:51 LabSZ sshd[32017]: input_userauth_request: invalid user alarm [preauth]
+Dec 12 23:58:52 LabSZ sshd[32017]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:52 LabSZ sshd[32017]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:54 LabSZ sshd[32017]: Failed password for invalid user alarm from 158.140.138.225 port 39957 ssh2
+Dec 12 23:58:54 LabSZ sshd[32017]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:58:56 LabSZ sshd[32019]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:58:56 LabSZ sshd[32019]: Invalid user guest from 158.140.138.225
+Dec 12 23:58:56 LabSZ sshd[32019]: input_userauth_request: invalid user guest [preauth]
+Dec 12 23:58:57 LabSZ sshd[32019]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:58:57 LabSZ sshd[32019]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:58:58 LabSZ sshd[32019]: Failed password for invalid user guest from 158.140.138.225 port 40134 ssh2
+Dec 12 23:58:59 LabSZ sshd[32019]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:59:01 LabSZ sshd[32021]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:59:01 LabSZ sshd[32021]: Invalid user test from 158.140.138.225
+Dec 12 23:59:01 LabSZ sshd[32021]: input_userauth_request: invalid user test [preauth]
+Dec 12 23:59:01 LabSZ sshd[32021]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:59:01 LabSZ sshd[32021]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:59:03 LabSZ sshd[32021]: Failed password for invalid user test from 158.140.138.225 port 40278 ssh2
+Dec 12 23:59:03 LabSZ sshd[32021]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:59:05 LabSZ sshd[32023]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:59:05 LabSZ sshd[32023]: Invalid user cirros from 158.140.138.225
+Dec 12 23:59:05 LabSZ sshd[32023]: input_userauth_request: invalid user cirros [preauth]
+Dec 12 23:59:06 LabSZ sshd[32023]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:59:06 LabSZ sshd[32023]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:59:07 LabSZ sshd[32023]: Failed password for invalid user cirros from 158.140.138.225 port 40444 ssh2
+Dec 12 23:59:07 LabSZ sshd[32023]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:59:09 LabSZ sshd[32025]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:59:09 LabSZ sshd[32025]: Invalid user cirros from 158.140.138.225
+Dec 12 23:59:09 LabSZ sshd[32025]: input_userauth_request: invalid user cirros [preauth]
+Dec 12 23:59:10 LabSZ sshd[32025]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:59:10 LabSZ sshd[32025]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:59:13 LabSZ sshd[32025]: Failed password for invalid user cirros from 158.140.138.225 port 40572 ssh2
+Dec 12 23:59:13 LabSZ sshd[32025]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]
+Dec 12 23:59:15 LabSZ sshd[32027]: reverse mapping checking getaddrinfo for 225-138-140-158.myrepublic.com.sg [158.140.138.225] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 12 23:59:15 LabSZ sshd[32027]: Invalid user ethos from 158.140.138.225
+Dec 12 23:59:15 LabSZ sshd[32027]: input_userauth_request: invalid user ethos [preauth]
+Dec 12 23:59:15 LabSZ sshd[32027]: pam_unix(sshd:auth): check pass; user unknown
+Dec 12 23:59:15 LabSZ sshd[32027]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=158.140.138.225 
+Dec 12 23:59:17 LabSZ sshd[32027]: Failed password for invalid user ethos from 158.140.138.225 port 40766 ssh2
+Dec 12 23:59:18 LabSZ sshd[32027]: Received disconnect from 158.140.138.225: 11: Bye Bye [preauth]

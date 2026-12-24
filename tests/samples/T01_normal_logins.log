@@ -1,0 +1,12 @@
+Dec 12 09:02:11 demo sshd[701]: Accepted password for dana from 198.51.100.21 port 50701 ssh2
+Dec 12 09:02:11 demo sshd[701]: pam_unix(sshd:session): session opened for user dana by (uid=0)
+Dec 12 09:15:40 demo sshd[702]: Accepted password for omar from 198.51.100.22 port 50702 ssh2
+Dec 12 09:15:40 demo sshd[702]: pam_unix(sshd:session): session opened for user omar by (uid=0)
+Dec 12 11:47:03 demo sshd[703]: Accepted password for dana from 198.51.100.21 port 50703 ssh2
+Dec 12 11:47:03 demo sshd[703]: pam_unix(sshd:session): session opened for user dana by (uid=0)
+Dec 12 14:20:55 demo sshd[704]: Accepted password for lin from 198.51.100.23 port 50704 ssh2
+Dec 12 14:20:55 demo sshd[704]: pam_unix(sshd:session): session opened for user lin by (uid=0)
+Dec 12 18:31:09 demo sshd[705]: Accepted password for omar from 198.51.100.22 port 50705 ssh2
+Dec 12 18:31:09 demo sshd[705]: pam_unix(sshd:session): session opened for user omar by (uid=0)
+Dec 13 08:58:27 demo sshd[706]: Accepted password for lin from 198.51.100.23 port 50706 ssh2
+Dec 13 08:58:27 demo sshd[706]: pam_unix(sshd:session): session opened for user lin by (uid=0)

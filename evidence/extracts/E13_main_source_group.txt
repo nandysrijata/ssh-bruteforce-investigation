@@ -1,0 +1,30 @@
+E13: 16 addresses that behave the same way
+==========================================
+
+Each one only ever tried root, almost always used all six guesses until the server hung up, and left no goodbye text.
+Each one also opened a new connection every 15 to 19 seconds.
+Together: 216,156 attempts, 62.7% of the whole attack. Owners come from registry lookups on 2026-12-22.
+
+59.63.188.30      86,294 attempts  2018-01-03 10:07 to 2018-01-05 12:22  every 15 s  China Telecom, Jiangxi (record last changed 2021-06-15)
+58.242.83.25      43,147 attempts  2018-01-01 08:48 to 2018-01-02 17:13  every 16 s  China Unicom, Anhui (record last changed 2008-12-30)
+218.65.30.30      25,102 attempts  2018-01-01 14:23 to 2018-01-02 11:12  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.87.109.156    21,377 attempts  2018-01-03 15:01 to 2018-01-04 12:17  every 19 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+182.100.67.120    18,513 attempts  2018-01-01 20:32 to 2018-01-02 11:31  every 16 s  China Telecom, Jiangxi (record last changed 2021-06-15)
+182.100.67.52     10,198 attempts  2017-12-30 08:37 to 2018-01-05 07:32  every 17 s  China Telecom, Jiangxi (record last changed 2021-06-15)
+218.65.30.126      5,429 attempts  2017-12-31 02:37 to 2017-12-31 07:19  every 17 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.124      1,014 attempts  2017-12-29 18:44 to 2018-01-06 22:30  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.123        906 attempts  2018-01-04 15:58 to 2018-01-04 16:42  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.43         840 attempts  2018-01-06 02:09 to 2018-01-06 02:50  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.87.109.154       726 attempts  2018-01-03 04:12 to 2018-01-03 04:47  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.122        708 attempts  2018-01-05 04:27 to 2018-01-05 04:58  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.190        678 attempts  2017-12-30 15:50 to 2017-12-30 16:23  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+182.100.67.4         474 attempts  2018-01-05 12:07 to 2018-01-06 08:27  every 16 s  China Telecom, Jiangxi (record last changed 2021-06-15)
+218.65.30.40         402 attempts  2017-12-30 16:42 to 2017-12-30 17:01  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+218.65.30.61         348 attempts  2018-01-06 19:22 to 2018-01-06 19:38  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+
+The same style and rhythm, but too small to be counted in the group (fewer than 50 full connections):
+113.195.145.79       212 attempts  2018-01-07 05:58 to 2018-01-07 06:07  every 16 s  China Unicom, Jiangxi (record last changed 2025-01-22)
+218.65.30.134        162 attempts  2017-12-29 23:36 to 2017-12-29 23:43  every 16 s  China Telecom, Jiangxi (record last changed 2008-09-04)
+
+The style alone is not rare. Another 226 addresses showed it in passing, 213 of them in a single connection.
+What sets the group apart is the scale, the shared rhythm and, for all but 58.242.83.25, the shared provider.

@@ -1,0 +1,6 @@
+# The original log is large and contains the names of real people.
+evidence/raw/
+evidence/archive/
+
+__pycache__/
+.DS_Store

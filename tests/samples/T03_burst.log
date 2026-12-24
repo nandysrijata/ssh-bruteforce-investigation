@@ -1,0 +1,30 @@
+Jan  3 10:07:04 LabSZ sshd[27130]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:06 LabSZ sshd[27130]: Failed password for root from 59.63.188.30 port 11972 ssh2
+Jan  3 10:07:20 LabSZ sshd[27130]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 11972 ssh2]
+Jan  3 10:07:20 LabSZ sshd[27130]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  3 10:07:20 LabSZ sshd[27130]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:20 LabSZ sshd[27130]: PAM service(sshd) ignoring max retries; 6 > 3
+Jan  3 10:07:21 LabSZ sshd[27146]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:23 LabSZ sshd[27146]: Failed password for root from 59.63.188.30 port 30050 ssh2
+Jan  3 10:07:36 LabSZ sshd[27146]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 30050 ssh2]
+Jan  3 10:07:36 LabSZ sshd[27146]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  3 10:07:36 LabSZ sshd[27146]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:36 LabSZ sshd[27146]: PAM service(sshd) ignoring max retries; 6 > 3
+Jan  3 10:07:37 LabSZ sshd[27162]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:40 LabSZ sshd[27162]: Failed password for root from 59.63.188.30 port 47580 ssh2
+Jan  3 10:07:53 LabSZ sshd[27162]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 47580 ssh2]
+Jan  3 10:07:53 LabSZ sshd[27162]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  3 10:07:53 LabSZ sshd[27162]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:53 LabSZ sshd[27162]: PAM service(sshd) ignoring max retries; 6 > 3
+Jan  3 10:07:55 LabSZ sshd[27175]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:07:57 LabSZ sshd[27175]: Failed password for root from 59.63.188.30 port 1620 ssh2
+Jan  3 10:08:09 LabSZ sshd[27175]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 1620 ssh2]
+Jan  3 10:08:09 LabSZ sshd[27175]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  3 10:08:09 LabSZ sshd[27175]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:08:09 LabSZ sshd[27175]: PAM service(sshd) ignoring max retries; 6 > 3
+Jan  3 10:08:11 LabSZ sshd[27190]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:08:13 LabSZ sshd[27190]: Failed password for root from 59.63.188.30 port 19370 ssh2
+Jan  3 10:08:26 LabSZ sshd[27190]: message repeated 5 times: [ Failed password for root from 59.63.188.30 port 19370 ssh2]
+Jan  3 10:08:26 LabSZ sshd[27190]: Disconnecting: Too many authentication failures for root [preauth]
+Jan  3 10:08:26 LabSZ sshd[27190]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=59.63.188.30  user=root
+Jan  3 10:08:26 LabSZ sshd[27190]: PAM service(sshd) ignoring max retries; 6 > 3

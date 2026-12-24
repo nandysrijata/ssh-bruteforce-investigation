@@ -1,0 +1,16 @@
+E05: 8 addresses used the same 61-step list
+===========================================
+
+Every address below tried the same usernames in the same order. The hostnames, recorded in the log at the time, belong to unrelated internet providers.
+
+158.140.138.225   first seen 2017-12-12 23:54:22  line 105762  225-138-140-158.myrepublic.com.sg
+132.147.49.216    first seen 2017-12-14 05:24:13  line 118213  132-147-49-216-dhcp.aoo.pa.atlanticbb.net
+66.171.88.199     first seen 2017-12-16 11:33:46  line 141774  fttu-66-171-88-199.bvunet.net
+103.224.166.40    first seen 2017-12-18 19:44:09  line 216506  40-166-224-103.myrepublic.com.sg
+190.196.234.141   first seen 2018-01-02 16:09:29  line 408013  (no hostname in log)
+187.119.142.14    first seen 2018-01-04 01:24:55  line 534456  ip-187-119-142-14.user.vivozap.com.br
+118.96.253.193    first seen 2018-01-04 10:44:18  line 580371  (no hostname in log)
+94.167.233.38     first seen 2018-01-04 11:25:03  line 583391  (no hostname in log)
+
+The shared list, in order (x = number of tries in a row):
+  root x2, ubnt x1, root x24, admin x10, user x1, root x5, pi x2, xbmc x1, volumio x1, oracle x1, nagios x1, vagrant x1, support x1, debian x1, ubuntu x1, debian x1, ubuntu x1, alarm x1, guest x1, test x1, cirros x2, ethos x1
